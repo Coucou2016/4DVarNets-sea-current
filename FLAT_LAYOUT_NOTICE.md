@@ -179,6 +179,20 @@ git checkout v0.3.1-paper-report-pack
   (CeCILL-C, CEA/CNRS/INRIA). See `LICENSE` (MIT for original contributions)
   and `NOTICE` for the full dual-license / attribution statement. Any reuse of
   upstream-derived code must respect CeCILL-C.
+- **Chinese manuscript and its audit.** `PAPER_ZH_OPTIMIZED.md` is the Chinese
+  manuscript, `论文手稿_中文优化版.docx` / `.pdf` are the Word and PDF renderings
+  (with a live Word TOC, typeset equations, embedded figures and three-line
+  tables), and `AUDIT_ZH.md` / `审查文档_中文版.docx` / `.pdf` are the audit
+  document. The figures they embed are `fig_zh_*.png` at the root. Build and
+  verification scripts are `scripts__make_zh_figures.py`,
+  `scripts__build_docx_zh.py`, `scripts__finalize_docx_zh.py`,
+  `scripts__build_audit_docx_zh.py`, `scripts__check_numbers_zh.py`,
+  `scripts__make_tables.py`, `scripts__reverify_seed0.py` and
+  `scripts__audit_probe.py`. Every number in the Chinese manuscript was
+  re-derived from `results__post_p0__*.json`,
+  `results__post_p0__sensitivity__sensitivity_summary.json` and
+  `results__physics_ops__physics_ops_validation.json`; the checker reports no
+  unmatched value.
 
 ---
 
@@ -191,5 +205,7 @@ git checkout v0.3.1-paper-report-pack
 | How do I run the code? | `python flat_unflatten.py --out .` → `pytest tests/ -q`, **or** `git checkout structured`. |
 | How do I re-flatten? | `python flat_flatten.py --dry-run` then `python flat_flatten.py`. |
 | Where are the paper/report? | `docs__paper__PAPER.md` / `docs__paper__paper.pdf` / `docs__report__report.md` / `docs__report__report.html` / `docs__report__report.pdf`. |
+| Where is the Chinese paper? | `PAPER_ZH_OPTIMIZED.md`, plus `论文手稿_中文优化版.docx` / `.pdf`. |
+| Where is the audit? | `AUDIT_ZH.md`, plus `审查文档_中文版.docx` / `.pdf`. |
 | Where are the core results? | `results__post_p0__*`, `results__physics_ops__*`, `results__legacy_pre_review2__*`. |
 | Why is `data/natl60/*.nc` missing? | ~35 GB; re-download with `scripts/download_natl60.py` (see §4). |
