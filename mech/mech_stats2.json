@@ -1,0 +1,174 @@
+{
+  "models": {
+    "B1": {
+      "ow_pred": {
+        "frac_strain_dom": 0.6399598052536232,
+        "frac_vort_dom": 0.36004019474637683,
+        "frac_front_branch": 0.6399598052536232
+      },
+      "ow_truth": {
+        "frac_strain_dom": 0.6123943236714976,
+        "frac_vort_dom": 0.3876056763285024,
+        "frac_front_branch": 0.6123943236714976
+      },
+      "asym_pred": {
+        "frac_cyclonic": 0.30158797554347827,
+        "rms_cyclonic": 0.31804168224334717,
+        "rms_anticyclonic": 0.1767766922712326,
+        "cyc_ant_rms_ratio": 1.7991154193878174
+      },
+      "asym_truth": {
+        "frac_cyclonic": 0.34575030193236717,
+        "rms_cyclonic": 0.31747469305992126,
+        "rms_anticyclonic": 0.19154486060142517,
+        "cyc_ant_rms_ratio": 1.6574430465698242
+      },
+      "conv_pred": {
+        "delta_in_strain_dom": -0.0020371638238430023,
+        "delta_in_vort_dom": -0.0021307477727532387,
+        "frac_convergent_in_strain_dom": 0.5099778107054131
+      },
+      "conv_truth": {
+        "delta_in_strain_dom": -0.003952628932893276,
+        "delta_in_vort_dom": 0.0049757943488657475,
+        "frac_convergent_in_strain_dom": 0.5571613459879207
+      }
+    },
+    "B2": {
+      "ow_pred": {
+        "frac_strain_dom": 0.6272526985205314,
+        "frac_vort_dom": 0.3727473014794686,
+        "frac_front_branch": 0.6272526985205314
+      },
+      "ow_truth": {
+        "frac_strain_dom": 0.6123943236714976,
+        "frac_vort_dom": 0.3876056763285024,
+        "frac_front_branch": 0.6123943236714976
+      },
+      "asym_pred": {
+        "frac_cyclonic": 0.345512058423913,
+        "rms_cyclonic": 0.3340379595756531,
+        "rms_anticyclonic": 0.21074652671813965,
+        "cyc_ant_rms_ratio": 1.5850223302841187
+      },
+      "asym_truth": {
+        "frac_cyclonic": 0.34575030193236717,
+        "rms_cyclonic": 0.31747469305992126,
+        "rms_anticyclonic": 0.19154486060142517,
+        "cyc_ant_rms_ratio": 1.6574430465698242
+      },
+      "conv_pred": {
+        "delta_in_strain_dom": -0.0023512106854468584,
+        "delta_in_vort_dom": -0.0012853872030973434,
+        "frac_convergent_in_strain_dom": 0.5302521482428596
+      },
+      "conv_truth": {
+        "delta_in_strain_dom": -0.003952628932893276,
+        "delta_in_vort_dom": 0.0049757943488657475,
+        "frac_convergent_in_strain_dom": 0.5571613459879207
+      }
+    },
+    "M1": {
+      "ow_pred": {
+        "frac_strain_dom": 0.6119555782004831,
+        "frac_vort_dom": 0.38804206295289856,
+        "frac_front_branch": 0.6119555782004831
+      },
+      "ow_truth": {
+        "frac_strain_dom": 0.6123943236714976,
+        "frac_vort_dom": 0.3876056763285024,
+        "frac_front_branch": 0.6123943236714976
+      },
+      "asym_pred": {
+        "frac_cyclonic": 0.3800290609903382,
+        "rms_cyclonic": 0.3446071147918701,
+        "rms_anticyclonic": 0.23735055327415466,
+        "cyc_ant_rms_ratio": 1.4518909454345703
+      },
+      "asym_truth": {
+        "frac_cyclonic": 0.34575030193236717,
+        "rms_cyclonic": 0.31747469305992126,
+        "rms_anticyclonic": 0.19154486060142517,
+        "cyc_ant_rms_ratio": 1.6574430465698242
+      },
+      "conv_pred": {
+        "delta_in_strain_dom": -0.0035460293292999268,
+        "delta_in_vort_dom": 0.002523647854104638,
+        "frac_convergent_in_strain_dom": 0.5374706086420229
+      },
+      "conv_truth": {
+        "delta_in_strain_dom": -0.003952628932893276,
+        "delta_in_vort_dom": 0.0049757943488657475,
+        "frac_convergent_in_strain_dom": 0.5571613459879207
+      }
+    },
+    "M3": {
+      "ow_pred": {
+        "frac_strain_dom": 0.6113965315519324,
+        "frac_vort_dom": 0.38860346844806765,
+        "frac_front_branch": 0.6113965315519324
+      },
+      "ow_truth": {
+        "frac_strain_dom": 0.6123943236714976,
+        "frac_vort_dom": 0.3876056763285024,
+        "frac_front_branch": 0.6123943236714976
+      },
+      "asym_pred": {
+        "frac_cyclonic": 0.37395503094806765,
+        "rms_cyclonic": 0.352936714887619,
+        "rms_anticyclonic": 0.24268515408039093,
+        "cyc_ant_rms_ratio": 1.454298734664917
+      },
+      "asym_truth": {
+        "frac_cyclonic": 0.34575030193236717,
+        "rms_cyclonic": 0.31747469305992126,
+        "rms_anticyclonic": 0.19154486060142517,
+        "cyc_ant_rms_ratio": 1.6574430465698242
+      },
+      "conv_pred": {
+        "delta_in_strain_dom": -0.005216860678046942,
+        "delta_in_vort_dom": 0.0026059793308377266,
+        "frac_convergent_in_strain_dom": 0.545203767077043
+      },
+      "conv_truth": {
+        "delta_in_strain_dom": -0.003952628932893276,
+        "delta_in_vort_dom": 0.0049757943488657475,
+        "frac_convergent_in_strain_dom": 0.5571613459879207
+      }
+    },
+    "M4": {
+      "ow_pred": {
+        "frac_strain_dom": 0.6208720184178744,
+        "frac_vort_dom": 0.37912798158212563,
+        "frac_front_branch": 0.6208720184178744
+      },
+      "ow_truth": {
+        "frac_strain_dom": 0.6123943236714976,
+        "frac_vort_dom": 0.3876056763285024,
+        "frac_front_branch": 0.6123943236714976
+      },
+      "asym_pred": {
+        "frac_cyclonic": 0.3572378849637681,
+        "rms_cyclonic": 0.35186144709587097,
+        "rms_anticyclonic": 0.21817581355571747,
+        "cyc_ant_rms_ratio": 1.6127426624298096
+      },
+      "asym_truth": {
+        "frac_cyclonic": 0.34575030193236717,
+        "rms_cyclonic": 0.31747469305992126,
+        "rms_anticyclonic": 0.19154486060142517,
+        "cyc_ant_rms_ratio": 1.6574430465698242
+      },
+      "conv_pred": {
+        "delta_in_strain_dom": -0.0026577049866318703,
+        "delta_in_vort_dom": 0.004745332058519125,
+        "frac_convergent_in_strain_dom": 0.5343755936324608
+      },
+      "conv_truth": {
+        "delta_in_strain_dom": -0.003952628932893276,
+        "delta_in_vort_dom": 0.0049757943488657475,
+        "frac_convergent_in_strain_dom": 0.5571613459879207
+      }
+    }
+  }
+}

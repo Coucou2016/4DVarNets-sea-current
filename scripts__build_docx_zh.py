@@ -246,8 +246,8 @@ def add_inline(paragraph, text: str, size: float | None = None) -> None:
             set_run_font(paragraph.add_run(tok), size=size)
 
 
-def build() -> None:
-    md = SRC.read_text(encoding="utf-8")
+def build(src: Path = SRC, out: Path = OUT) -> None:
+    md = src.read_text(encoding="utf-8")
     lines = md.splitlines()
     doc = Document()
     style_document(doc)
@@ -404,9 +404,13 @@ def build() -> None:
     core.subject = "海表流反演；4DVarNet；NATL60 观测系统模拟试验"
     core.author = "4DVarNets-sea-current 研究项目"
     core.keywords = "海表流；4DVarNet；SST-SSH 协同；表层准地转；NATL60"
-    doc.save(OUT)
-    print("wrote", OUT, "| equations:", eq_no)
+    doc.save(out)
+    print("wrote", out, "| equations:", eq_no)
 
 
 if __name__ == "__main__":
-    build()
+    import sys
+    if len(sys.argv) >= 3:
+        build(Path(sys.argv[1]), Path(sys.argv[2]))
+    else:
+        build()

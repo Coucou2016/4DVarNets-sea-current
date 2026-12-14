@@ -1,0 +1,22 @@
+{
+  "B1": {
+    "spec_slope_pred": -5.825493793899063,
+    "spec_slope_truth": -5.229930434591285
+  },
+  "B2": {
+    "spec_slope_pred": -5.294697329948383,
+    "spec_slope_truth": -5.229930434591285
+  },
+  "M1": {
+    "spec_slope_pred": -5.499432784622686,
+    "spec_slope_truth": -5.229930434591285
+  },
+  "M3": {
+    "spec_slope_pred": -5.386040689126043,
+    "spec_slope_truth": -5.229930434591285
+  },
+  "M4": {
+    "spec_slope_pred": -5.418640545837334,
+    "spec_slope_truth": -5.229930434591285
+  }
+}

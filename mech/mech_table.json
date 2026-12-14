@@ -1,0 +1,61 @@
+{
+  "rows": [
+    {
+      "config": "B1",
+      "skew_zeta": 0.714,
+      "rms_sigma": 0.25,
+      "conv_strain_dom": -0.002,
+      "front_branch": 0.64,
+      "cyc_ant_ratio": 1.799,
+      "spec_slope": -5.825493793899063
+    },
+    {
+      "config": "B2",
+      "skew_zeta": 1.318,
+      "rms_sigma": 0.28,
+      "conv_strain_dom": -0.0024,
+      "front_branch": 0.627,
+      "cyc_ant_ratio": 1.585,
+      "spec_slope": -5.294697329948383
+    },
+    {
+      "config": "M1",
+      "skew_zeta": 1.255,
+      "rms_sigma": 0.31,
+      "conv_strain_dom": -0.0035,
+      "front_branch": 0.612,
+      "cyc_ant_ratio": 1.452,
+      "spec_slope": -5.499432784622686
+    },
+    {
+      "config": "M3",
+      "skew_zeta": 1.228,
+      "rms_sigma": 0.315,
+      "conv_strain_dom": -0.0052,
+      "front_branch": 0.611,
+      "cyc_ant_ratio": 1.454,
+      "spec_slope": -5.386040689126043
+    },
+    {
+      "config": "M4",
+      "skew_zeta": 1.405,
+      "rms_sigma": 0.299,
+      "conv_strain_dom": -0.0027,
+      "front_branch": 0.621,
+      "cyc_ant_ratio": 1.613,
+      "spec_slope": -5.418640545837334
+    }
+  ],
+  "truth": {
+    "skew_zeta": 1.32,
+    "rms_sigma": 0.24,
+    "conv_strain_dom": -0.004,
+    "front_branch": 0.612,
+    "cyc_ant_ratio": 1.657,
+    "spec_slope": -5.229930434591285
+  },
+  "n_windows": 46,
+  "f0": 8.963e-05,
+  "dx_m": 4382.6,
+  "dy_m": 5559.7
+}
